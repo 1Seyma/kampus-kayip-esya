@@ -129,14 +129,14 @@ try {
         [
             'item_id' => $esyaIds['AirPods kutusu'],
             'user_id' => $ogrenci1Id,
-            'aciklama_notu' => '3 Kasım öğle yemeğinden sonra yemekhanede şeffaf kılıflı AirPods kutumu düşürdüm.',
+            'aciklama_notu' => 'Öğle yemeğinden sonra yemekhanede düşürmüşüm, şeffaf kılıfı vardı. Gerekirse telefonumdan bağlantısını da gösterebilirim.',
             'durum' => 'bekliyor',
             'karar_tarihi' => null,
         ],
         [
             'item_id' => $esyaIds['Öğrenci kimlik kartı'],
             'user_id' => $ogrenci2Id,
-            'aciklama_notu' => 'Otopark çıkışında mavi kart koruyuculu öğrenci kimlik kartımı kaybettim.',
+            'aciklama_notu' => 'Otopark çıkışında düşmüş, mavi kart koruyuculu olan benim kimliğim. Danışmadan teslim aldım.',
             'durum' => 'onaylandi',
             'karar_tarihi' => $yil . '-11-03 16:30:00',
         ],

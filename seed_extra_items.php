@@ -48,6 +48,7 @@ try {
             'bulundugu_yer' => 'Merkez Kütüphane',
             'bulunma_tarihi' => $yil . '-11-05',
             'durum' => 'talep var',
+            'talep_notu' => 'Sessiz salon girişindeki dolapta unutmuşum. Kapağında ufak bir çizik var, benim termosum.',
         ],
         [
             'baslik' => 'Kahverengi Deri Kartlık',
@@ -56,6 +57,7 @@ try {
             'bulundugu_yer' => 'Öğrenci İşleri Önü',
             'bulunma_tarihi' => $yil . '-11-05',
             'durum' => 'teslim edildi',
+            'talep_notu' => 'Öğrenci İşleri önündeki bankta düşürdüğüm kartlık, içinde banka ve ulaşım kartım vardı. Aldım, teşekkürler.',
         ],
         [
             'baslik' => 'KYK Yurt ve Oda Anahtarlığı',
@@ -80,6 +82,7 @@ try {
             'bulundugu_yer' => 'Merkez Konferans Salonu',
             'bulunma_tarihi' => $yil . '-11-08',
             'durum' => 'talep var',
+            'talep_notu' => 'Konferansta arka sırada unutmuşum, M beden lacivert fermuarlı olan benimki.',
         ],
         [
             'baslik' => 'USB-C Şarj Adaptörü ve Kablosu',
@@ -96,6 +99,7 @@ try {
             'bulundugu_yer' => 'İİBF 205 Nolu Derslik',
             'bulunma_tarihi' => $yil . '-11-10',
             'durum' => 'teslim edildi',
+            'talep_notu' => '205’te dersten sonra kürsünün yanında kalmış, gri bez kılıfıyla birlikte teslim aldım.',
         ],
         [
             'baslik' => 'Kampüs Bisiklet Kilidi Anahtarı',
@@ -112,6 +116,7 @@ try {
             'bulundugu_yer' => 'Rektörlük Girişi',
             'bulunma_tarihi' => $yil . '-11-12',
             'durum' => 'talep var',
+            'talep_notu' => 'Rektörlük girişindeki şemsiyeliğe bırakıp çıkmışım, otomatik açılan şeffaf olan benimki.',
         ],
     ];
 
@@ -161,7 +166,7 @@ try {
                 $stmtTalepEkle->execute([
                     $esyaId,
                     $talepEdenOgrenciId,
-                    $esya['baslik'] . ' bana aittir, ayırt edici detayları teslim sırasında doğrulayabilirim.',
+                    $esya['talep_notu'],
                     'bekliyor',
                     null,
                 ]);
@@ -172,7 +177,7 @@ try {
                 $stmtTalepEkle->execute([
                     $esyaId,
                     $talepEdenOgrenciId,
-                    $esya['baslik'] . ' sahiplik doğrulaması yapılarak teslim alınmıştır.',
+                    $esya['talep_notu'],
                     'onaylandi',
                     date('Y-m-d H:i:s'),
                 ]);
